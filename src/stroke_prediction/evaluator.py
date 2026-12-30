@@ -14,9 +14,9 @@ class Evaluator:
 
     def accuracy_table(self, models, X_test, y_test, paper_acc):
         self.paper_acc = []
-        for i,m in enumerate(models, 1):
+        for i,m in enumerate(models):
             y_pred = m.predict(X_test)
-            acc = accuracy_score(y_test, y_pred)
+            acc = round(accuracy_score(y_test, y_pred), 4)
             self.paper_acc.append({"experiment": i, "accuracy": acc, "paper_acc" : paper_acc})
 
             print(f"Experiment {i+1}: {acc}")

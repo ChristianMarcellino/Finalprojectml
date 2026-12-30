@@ -15,6 +15,6 @@ EXPERIMENTS = [
     dict(max_depth=10, learning_rate=0.2,  min_child_weight=1, n_estimators=60,  random_state=5),
     dict(max_depth=10, learning_rate=0.3,  min_child_weight=1, n_estimators=70,  random_state=50),
     dict(max_depth=12, learning_rate=0.4,  min_child_weight=2, n_estimators=100, random_state=4),
-    dict(max_depth=15, learning_rate=0.09,                     n_estimators=100),
+    dict(max_depth=15, learning_rate=0.09, n_estimators=100),
 ]
 PAPER_ACC = [0.91, 0.92, 0.93, 0.95, 0.96]

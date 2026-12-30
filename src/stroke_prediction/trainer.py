@@ -15,5 +15,5 @@ class ModelTrainer:
 
     def save(self, folder):
         Path("../" / folder).mkdir(parents=True, exist_ok=True)
-        for i, m in enumerate(self.models, 1):
-            m.save_model(Path("../" / folder) / f"xgb_experiment_{i}.json")
+        for i, m in enumerate(self.models):            
+            m.save_model(Path("../" / folder) / f"xgb_experiment_{i+1}.json")
