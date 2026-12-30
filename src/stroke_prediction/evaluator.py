@@ -14,12 +14,12 @@ class Evaluator:
 
     def accuracy_table(self, models, X_test, y_test, paper_acc):
         self.paper_acc = []
-        for i,m in enumerate(models):
+        for i,m in enumerate(models,1):
             y_pred = m.predict(X_test)
             acc = round(accuracy_score(y_test, y_pred), 4)
             self.paper_acc.append({"experiment": i, "accuracy": acc, "paper_acc" : paper_acc})
 
-            print(f"Experiment {i+1}: {acc}")
+            print(f"Experiment {i}: {acc}")
         df = pd.DataFrame(self.paper_acc)
         df.to_csv(self.result_dir / "experiment_accuracy.csv", index=False)
         return df
